@@ -1,0 +1,20 @@
+# Studio files, lock files and generated outputs
+*.rbxl
+*.rbxlx
+*.lock
+/build/
+/sourcemap*.json
+*.log
+.cache/
+.tmp/
+.env*
+*.pem
+*.key
+*.pfx
+credentials*.json
+# Local planning archive and references
+/Development_Plan.md
+/GDD.md
+/Map_Layout.md
+/Roadmap.md
+/docs/Phase_*
